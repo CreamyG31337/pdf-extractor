@@ -6,7 +6,7 @@ The main script renders the first PDF page to a PNG image, sends that image to a
 
 ## Requirements
 
-- Python 3.14 or newer
+- Python 3.13 or newer
 - [`uv`](https://docs.astral.sh/uv/)
 - An API key for the selected vision provider
 
